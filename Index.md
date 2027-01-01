@@ -13,3 +13,6 @@ All solved problems organized by pattern/category.
 
 ## Heap / Priority Queue
 - [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
+
+## Arrays & Hashing
+- [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
