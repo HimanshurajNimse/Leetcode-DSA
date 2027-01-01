@@ -7,8 +7,8 @@
 | **Language** | python3 |
 | **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
-| **Runtime** | 101 ms |
-| **Memory** | 31.1 MB |
+| **Runtime** | 52 ms |
+| **Memory** | 31.4 MB |
 
 ## Problem Description
 
