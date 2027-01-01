@@ -12,6 +12,7 @@ All solved problems organized by pattern/category.
 - [Delete Node in a BST](./LeetCode/Medium/Delete%20Node%20in%20a%20BST) - *Medium*
 
 ## Heap / Priority Queue
+- [Last Stone Weight](./LeetCode/Easy/Last%20Stone%20Weight) - *Easy*
 - [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
 
 ## Arrays & Hashing
