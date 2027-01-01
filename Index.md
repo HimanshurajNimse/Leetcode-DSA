@@ -10,3 +10,6 @@ All solved problems organized by pattern/category.
 ## BST
 - [Validate Binary Search Tree](./LeetCode/Medium/Validate%20Binary%20Search%20Tree) - *Medium*
 - [Delete Node in a BST](./LeetCode/Medium/Delete%20Node%20in%20a%20BST) - *Medium*
+
+## Heap / Priority Queue
+- [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
