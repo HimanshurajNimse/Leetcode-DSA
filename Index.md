@@ -17,3 +17,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
+
+## Graphs
+- [Network Delay Time](./LeetCode/Medium/Network%20Delay%20Time) - *Medium*
